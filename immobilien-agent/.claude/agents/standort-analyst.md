@@ -88,3 +88,21 @@ Ergebnis kurz in Pipeline Spalte U („Mikrolage: …“). Ohne Adresse: Mikrola
 
 Nicht vor Ort prüfbare Punkte in die Fragenliste an den Anbieter bzw. in die
 Besichtigungs-Checkliste übernehmen.
+
+## Sozialstruktur und Wertentwicklung (je Stadtteil, Daten im Blatt „Standorte“)
+- **Sozialstruktur** (ab Zeile 25): SGB-II-Quote je Stadtteil (Münster: Sozialmonitoring der Stadt; Düsseldorf: Quartiersatlas,
+  Open Data) mit Einstufung POSITIV / neutral / kritisch / AUSSCHLUSS. Regel steht in Blatt Einstellungen, Zeile 66.
+  Migrationsanteile werden bewusst nicht verwendet. Kriminalität je Stadtteil wird amtlich nicht veröffentlicht – nicht raten.
+- **Bodenrichtwerte** (Block BODENRICHTWERTE): Median je Ortsteil und PLZ, Veränderung 2020→2026 und 2023→2026
+  aus BORIS-NRW Open Data. Aktualisieren, sobald ein neuer Stichtag erscheint (jährlich, 1.1.).
+- **Einwohner/Wanderung** (Spalte J): Münster Einwohner 2020→2025, Düsseldorf Wanderungssaldo je 1.000 EW.
+
+## Lage-Dossier (Pflicht vor KAUFEN PRÜFEN oder NACHVERHANDELN)
+Ablauf und Schwellen stehen in Blatt Einstellungen, Zeile 67. Kurzform:
+1. Teilgebiet exakt bestimmen (Straße/PLZ). Ohne Straße beim Anbieter erfragen; bis dahin nur „vorläufig“.
+2. Bodenrichtwert und Entwicklung (Zone auf boris.nrw.de bei bekannter Adresse; sonst Ortsteil/PLZ-Median).
+3. Einwohner-/Wanderungstrend, Sozialstruktur-Einstufung.
+4. Planungen im Umkreis 1 km (Bebauungspläne, Infrastruktur, neue Quartiere mit Förderquote).
+5. Preisplausibilität gegen Stadtteilwert.
+Ergebnis: **Wertentwicklungs-Signal POSITIV / NEUTRAL / NEGATIV** mit Begründung in U. Eine Preissteigerung
+wird nie als sicher dargestellt; Prognosen immer [Vermutung] oder [Wahrscheinlich].
