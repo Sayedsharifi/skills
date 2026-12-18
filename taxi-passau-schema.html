@@ -1,0 +1,52 @@
+<!-- Taxi Passau 24/7 – Strukturierte Daten für Google, Bing, Apple und KI-Modelle.
+     In WordPress in den <head> der Startseite einfügen (z. B. Rank Math → Schema → Custom oder Plugin "WPCode").
+     Danach die alten Schema-Blöcke "Sharifi Taxiunternehmen" (Person) und "Nonstop Taxi" (zweites Plugin) abschalten. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["TaxiService", "LocalBusiness"],
+  "@id": "https://nonstoptaxipassau.de/#taxi",
+  "name": "Taxi Passau 24/7",
+  "alternateName": ["Nonstop Taxi Passau", "Nonstop Taxi"],
+  "description": "Taxiunternehmen in Passau, rund um die Uhr (24/7, 365 Tage). Stadtfahrten, Hauptbahnhof, Flughafentransfer, Schiffsgäste, Krankenfahrten und Großraumtaxi bis 7 Personen. Bestellung per Telefon, WhatsApp oder Online-Formular.",
+  "url": "https://nonstoptaxipassau.de/",
+  "telephone": "+49 172 8311879",
+  "email": "12taxi247@gmail.com",
+  "logo": "https://nonstoptaxipassau.de/wp-content/uploads/2026/11/nonstop-taxi-passau-symbol.png",
+  "image": "https://nonstoptaxipassau.de/wp-content/uploads/2026/11/nonstop-taxi-montage-grossraum-passau-1600.jpg",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Schillerstraße 2",
+    "postalCode": "94032",
+    "addressLocality": "Passau",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE"
+  },
+  "areaServed": [
+    {"@type": "City", "name": "Passau"},
+    "Landkreis Passau", "Tiefenbach", "Thyrnau", "Salzweg", "Neuhaus am Inn", "Hutthurm", "Fürstenzell"
+  ],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  }],
+  "contactPoint": [{
+    "@type": "ContactPoint",
+    "telephone": "+49 172 8311879",
+    "contactType": "reservations",
+    "availableLanguage": ["de", "en", "es"],
+    "hoursAvailable": {"@type": "OpeningHoursSpecification", "opens": "00:00", "closes": "23:59",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]}
+  }],
+  "potentialAction": [
+    {"@type": "ReserveAction", "name": "Taxi online vorbestellen",
+     "target": {"@type": "EntryPoint", "urlTemplate": "https://nonstoptaxipassau.de/taxi-bestellen/"}},
+    {"@type": "CommunicateAction", "name": "Taxi per WhatsApp bestellen",
+     "target": {"@type": "EntryPoint", "urlTemplate": "https://wa.me/491728311879"}}
+  ],
+  "sameAs": []
+}
+</script>
